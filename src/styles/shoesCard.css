@@ -1,0 +1,28 @@
+@import "./fontsStyles.css";
+
+.tops,
+.bottoms,
+.shoes,
+.accessories {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 2em;
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+}
+
+.shoesTitle p:first-child,
+.topsTitle p:first-child,
+.bottomsTitle p:first-child,
+.accTitle p:first-child {
+  font-family: "spNike";
+  font-size: 2em;
+}
